@@ -1,4 +1,4 @@
-## Welcome to the Philosopher's Stone Craft!
+## Welcome to the Philosopher's Stone
 
 Philosopher's Stone permit of transmute different item with Minium Stone or Philosopher's Stone
 
